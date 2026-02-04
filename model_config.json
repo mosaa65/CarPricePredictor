@@ -1,0 +1,15 @@
+{
+    "brand_values": {
+        "Honda": 77237,
+        "Toyota": 75680,
+        "BMW": 135316,
+        "Ford": 79521
+    },
+    "depreciation_per_year": 4199.99590782561,
+    "depreciation_per_km": 0.07972877906564602,
+    "condition_multipliers": {
+        "Excellent": 1.0995315877086826,
+        "Fair": 0.8076557097691802,
+        "Good": 1.0
+    }
+}
